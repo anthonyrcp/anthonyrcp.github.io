@@ -1,15 +1,275 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Anthony Palfrey | Gameplay Programmer</title>
-
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Anthony Palfrey, games programming student and hobbyist game developer.">
+    <meta name="author" content="Anthony Palfrey">
+    <title>Anthony Palfrey | Games Programmer</title>
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
     <!-- Bootstrap CSS -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
           rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles.css">
 </head>
+
 <body>
-    <h1 class="text-primary">Hello, world!</h1>
+    <a class="skip-link" href="#main-section">Skip to content</a>
+
+    <section id="header-section">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid container-nav">
+                <a class="navbar-brand navbar-name fw-bold" href="index.html">
+                    Anthony Palfrey
+                    <p class="navbar-name-sub">Games programming student</p>
+                </a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse" id="navbarCollapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-md-0 nav-margin-left">
+                        <li class="nav-item"><a class="nav-link active text-nowrap" aria-current="page" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link active text-nowrap" href="#about-section">ABOUT ME</a></li>
+                        <li class="nav-item"><a class="nav-link active text-nowrap" href="assets/pdf/CV_2026.pdf" target="_blank">RESUME</a></li>
+                    </ul>
+                    <ul class="navbar-nav mb-2 mb-md-0 nav-margin-left social-list">
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
+                                <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
+                                <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+                                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
+                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="container hero-content text-center">
+            <p class="text-center">Hi, I'm Anthony, a second year:</p>
+            <h1 class="text-center">Games Programming Student</h1>
+            <p class="text-center">Welcome to my portfolio.</p>
+        </div>
+    </section>
+
+    <section id="filter-section" class="container">
+        <div class="section-head">
+            <h2 class="section-title">Projects</h2>
+            <ul class="list-unstyled list-inline filter-list" aria-label="Filter projects">
+                <li class="list-inline-item"><button type="button" class="btn btn-outline-light active" data-filter="all" aria-pressed="true">All</button></li>
+                <li class="list-inline-item"><button type="button" class="btn btn-outline-light" data-filter="university" aria-pressed="false">University</button></li>
+                <li class="list-inline-item"><button type="button" class="btn btn-outline-light" data-filter="personal" aria-pressed="false">Personal</button></li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="main-section" class="container">
+        <main class="row">
+            <article id="article-1" class="col-lg-12">
+                <div class="content-container">
+                    <div class="project-group">
+                        <div class="row justify-content-center g-4" id="project-grid">
+                            <div class="col-lg-6" data-type="university">
+                                <a href="project_1.html" class="showcase-card project-card">
+                                    <div class="project-card-body">
+                                        <div class="card-media" style="background-image: url(assets/groupproject-image.webp);" aria-hidden="true"></div>
+                                        <p class="project-status">Game | University (1st year)</p>
+                                        <h3 class="project-title">Don't Get Kitchen Nightmared</h3>
+                                        <p class="project-desc">
+                                            First-person procedural kitchen with hazard management and a shotgun, inspired by Kitchen Nightmares.
+                                        </p>
+                                        <ul class="tech-list">
+                                            <li>Unreal Engine 5</li>
+                                            <li>Blueprints</li>
+                                        </ul>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-6" data-type="university">
+                                <a href="project_2.html" class="showcase-card project-card">
+                                    <div class="project-card-body">
+                                        <div class="card-media" style="background-image: url(assets/Stealth-demo.webp);" aria-hidden="true"></div>
+                                        <p class="project-status">Game | University (1st year)</p>
+                                        <h3 class="project-title">Stealth Demo</h3>
+                                        <p class="project-desc">Demonstrates smart AI enemy types capable of systemic gameplay.</p>
+                                        <ul class="tech-list">
+                                            <li>Unreal Engine 5</li>
+                                            <li>Blueprints</li>
+                                        </ul>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-6" data-type="university">
+                                <a href="project_3.html" class="showcase-card project-card">
+                                    <div class="project-card-body">
+                                        <div class="card-media" style="background-image: url(assets/unitydungeontool.webp);" aria-hidden="true"></div>
+                                        <p class="project-status">Tool | University (1st year)</p>
+                                        <h3 class="project-title">Procedurally generated dungeon tool</h3>
+                                        <p class="project-desc">
+                                            Custom procedural dungeon generator built to explore layout rules and generation flow.
+                                        </p>
+                                        <ul class="tech-list">
+                                            <li>Unity</li>
+                                            <li>C#</li>
+                                        </ul>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-6" data-type="personal">
+                                <a href="project_4.html" class="showcase-card project-card">
+                                    <div class="project-card-body">
+                                        <div class="card-media" style="background-image: url(assets/dunkthebiscuit.webp);" aria-hidden="true"></div>
+                                        <p class="project-status">Game | Personal</p>
+                                        <h3 class="project-title">Dunk The Biscuit</h3>
+                                        <p class="project-desc">
+                                            A game jam entry about balancing how much to dunk a biscuit into a drink without it breaking.
+                                        </p>
+                                        <ul class="tech-list">
+                                            <li>Godot</li>
+                                            <li>GDScript / GLSL</li>
+                                        </ul>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-6" data-type="personal">
+                                <a href="project_5.html" class="showcase-card project-card">
+                                    <div class="project-card-body">
+                                        <div class="card-media" style="background-image: url(assets/skeleton-hit-2.webp);" aria-hidden="true"></div>
+                                        <p class="project-status">Game | Personal</p>
+                                        <h3 class="project-title">Souls Project</h3>
+                                        <p class="project-desc">
+                                            This project aims to remake the core systems from the souls game, Remnant. Featuring systemic enemies and data-table driven inventory.
+                                        </p>
+                                        <ul class="tech-list">
+                                            <li>Unreal Engine 5</li>
+                                            <li>Blueprints</li>
+                                        </ul>
+                                    </div>
+                                </a>
+                            </div>
+                            <div class="col-lg-6" data-type="university">
+                                
+                                    <div class="project-card-body project-work-in-progress">
+                                        <div class="card-media" style="background-image: url(assets/rigidbodycharacter-faded.png);" aria-hidden="true"></div>
+                                        <p class="project-status"></p>
+                                        <h3 class="project-title">WORK IN PROGRESS</h3>
+                                        <p class="project-desc">Forces-based character & vehicle controller</p>
+                                        <ul class="tech-list">
+                                            <li>Unity</li>
+                                            <li>C#</li>
+                                        </ul>
+                                    </div>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <section id="about-section" class="mt-5">
+                    <div class="content-container">
+                        <div class="row justify-content-center align-items-center g-4 about-row">
+
+                            <div class="col-lg-3 col-md-4 text-center about-image-col">
+                                <img src="assets/image_of_anthony.webp"
+                                     alt="Photo of Anthony Palfrey"
+                                     class="img-fluid author-image">
+                            </div>
+
+                            <div class="col-lg-7 col-md-8">
+                                <div class="about-card d-flex flex-column h-100">
+
+                                    <h2>About Me</h2>
+
+                                    <p>Hi, I'm Anthony, a second-year Games Programming student at Anglia Ruskin University.</p>
+
+                                    <p>
+                                        I'm primarily interested in <strong>gameplay and systems programming</strong>, with a focus on building reusable systems that are technically well-structured while remaining flexible and accessible to designers. 
+                                        I enjoy solving technical problems and creating tools and workflows that allow designers to iterate without requiring code changes.
+                                    </p>
+
+                                    <p>
+                                        My current interests include <strong>procedural generation</strong> and <strong>AI behaviour</strong> as I continue developing my understanding of game architecture and scalable software design.
+                                    </p>
+
+                                    <div class="text-center mt-auto">
+                                        <a class="btn btn-light px-4 reflect-btn my-1" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
+                                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                                            </svg>
+                                            Contact Me
+                                        </a>
+                                        <a href="assets/pdf/CV_2026.pdf" target="_blank" class="btn btn-light px-4 reflect-btn my-1">
+                                            View Resume
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </article>
+        </main>
+        <p class="text-center justify-content-center"><a class="page-top-link active" href="#header-section" aria-label="Back to the page top">Back to the top</a></p>
+    </section>
+
+    <section id="footer-section">
+        <div class="row">
+            <div class="col-lg-3 text-center text-lg-start">
+                <p><span class="fw-bold">Anthony Palfrey</span><br />Games programming student</p>
+            </div>
+            <div class="col-lg-9 d-flex justify-content-center justify-content-lg-end">
+                <ul class="navbar-nav flex-row gap-3">
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
+                            <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
+                        </a>
+                    </li>
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
+                            <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
+                        </a>
+                    </li>
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="col-lg-12 text-center justify-content-center">&copy;<span id="year"></span> Anthony Palfrey</p>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+        <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+        <script src="scripts/filter.js"></script>
+    </section>
 </body>
 </html>

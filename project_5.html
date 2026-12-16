@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="A souls game trying to replicate systems from the game, Remnant.">
+    <meta name="author" content="Anthony Palfrey">
+    <title>Souls Game | Anthony Palfrey</title>
+    <!-- Google fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+    <link rel="stylesheet" href="./src/styles-project.css">
+</head>
+
+<body>
+    <a class="skip-link" href="#main-section">Skip to content</a>
+
+    <section id="header-section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.62)), url(assets/skeleton-hit-2.webp);">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container-fluid container-nav">
+                <a class="navbar-brand navbar-name fw-bold" href="index.html">
+                    Anthony Palfrey
+                    <p class="navbar-name-sub">Games programming student</p>
+                </a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="navbar-collapse collapse" id="navbarCollapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-md-0 nav-margin-left">
+                        <li class="nav-item"><a class="nav-link active text-nowrap" aria-current="page" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link active text-nowrap" href="index.html#about-section">ABOUT ME</a></li>
+                        <li class="nav-item"><a class="nav-link active text-nowrap" href="assets/pdf/CV_2026.pdf" target="_blank">RESUME</a></li>
+                    </ul>
+                    <ul class="navbar-nav mb-2 mb-md-0 nav-margin-left social-list">
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
+                                <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
+                                <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+                                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="nav-item ms-auto">
+                            <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
+                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="project-intro" class="container">
+            <p class="back-row">
+                <a class="back-link" href="index.html" aria-label="Back to home page">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
+                    Back to home
+                </a>
+            </p>
+
+            <div class="row align-items-center g-4 g-xl-5">
+                <div class="col-lg-5">
+                    <h1>Remnant-inspired souls game</h1>
+                    <p class="lead-sub project-lead">
+                        Remake core Remnant-style combat, physical weapon swapping, and faction-aware enemy AI in Unreal Engine 5, backed by a data-table-driven inventory.
+                    </p>
+                    <p class="project-status">Game | Personal</p>
+                    <div class="project-actions">
+                        <a href="#" class="btn btn-outline-light" target="_blank">
+                            <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
+                            View on GitHub
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <video controls preload="metadata" class="video-wrapper">
+                        <source src="assets/video/souls-video.mp4" type="video/mp4" />
+                        Your browser doesn't support embedded video.
+                    </video>
+                </div>
+            </div>
+
+            <ul class="project-facts" aria-label="Project facts">
+                <li class="fact">
+
+                    <span class="fact-label">Duration</span>
+                    <span class="fact-value">Ongoing</span>
+                </li>
+                <li class="fact">
+
+                    <span class="fact-label">Software</span>
+                    <span class="fact-value">Unreal Engine 5</span>
+                </li>
+                <li class="fact">
+
+                    <span class="fact-label">Language</span>
+                    <span class="fact-value">C++ / Blueprints</span>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="main-section">
+        <div id="details">
+            <div class="container">
+                <h2 class="details-header">Project Details</h2>
+                <div class="details-copy">
+                    <p class="lead-sub">
+                        A Remnant-inspired souls game with similar combat, physical weapn switching and faction-aware enemy AI.
+                    </p>
+                    <p class="lead-sub">
+                        The main focus is on systemic enemy AI with EQS-based positioning and factions. The combat, weapon equipping and inventory will heavily follow Remnant's.
+                    </p>
+                    <p class="lead-sub">
+                        This project serves as testing for third-person combat flow and multi-faction enemy interactions.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <main>
+            <article id="article-1">
+                <div class="container">
+                    <h2 class="details-header">Highlights</h2>
+
+                    <div class="detail-row">
+                        <div class="detail-text">
+                            <h3>Ranged, Melee & EQS Positioning</h3>
+                            <p>
+                                For each type of enemy character, I created separate ranged and melee behaviors by using the EQS (Environment Query System).
+                            </p>
+
+                            <p>
+                                Melee enemy characters flank and encircle the player while waiting for a randomly determined delay period before they attack the player, 
+                                while the ranged enemy characters attempt to keep a target distance from the player as well as look for cover once they have low health.
+                            </p>
+                        </div>
+                        <div class="detail-media">
+                            <img src="assets/souls-circling.png" alt="Showing circling behaviour" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="detail-row reverse">
+                        <div class="detail-text">
+                            <h3>Factions & Systemic Threat Perception</h3>
+                            <p>
+                                I created factions to enable the characters to see enemies in other teams and other factions as well, enabling them to consider the enemies as threats. 
+                                This will ensure that the encounters are not restricted to the fight between the player's character and a single faction/team.
+                            </p>
+                        </div>
+                        <div class="detail-media">
+                            <img src="assets/gif/souls-faction.gif" alt="Showing enemies attacking each other" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="detail-row">
+                        <div class="detail-text">
+                            <h3>Data-Table Inventory & Physical Weapon Swapping</h3>
+                            <p>
+                                I implemented a data-table-driven inventory alongside a Remnant-inspired weapon flow supporting one melee weapon and two firearms, 
+                                each mapped to a physical attachment slot on the player.  Pressing attack triggers melee directly, while aiming draws the equipped firearm and physically returns the melee weapon to its slot on the character.
+                            </p>
+                        </div>
+                        <div class="detail-media">
+                            <img src="assets/souls-weapons.png" alt="Weapon attach system" loading="lazy" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="row justify-content-center reflection-row">
+                        <div class="reflection-text col-lg-10">
+                            <h2 class="reflection-title">Reflection</h2>
+                            <p>
+                                Building a Remnant-inspired prototype in Unreal Engine 5 is helping me understand how different combat mechanics become when the enemies react based on factions, health thresholds, and sight cover instead of merely following the player. 
+                                Managing the physics attachment points and switching between melee and gun combat also showed the importance of properly managing the state to ensure that the weapons are always synced up with the animations and attachments.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </article>
+        </main>
+        <p class="text-center justify-content-center"><a class="page-top-link active" href="#header-section" aria-label="Back to the page top">Back to the top</a></p>
+    </section>
+
+    <section id="footer-section">
+        <div class="row">
+            <div class="col-lg-3 text-center text-lg-start">
+                <p><span class="fw-bold">Anthony Palfrey</span><br />Games programming student</p>
+            </div>
+            <div class="col-lg-9 d-flex justify-content-center justify-content-lg-end">
+                <ul class="navbar-nav flex-row gap-3">
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
+                            <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
+                        </a>
+                    </li>
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
+                            <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
+                        </a>
+                    </li>
+                    <li class="nav-item ms-auto">
+                        <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
+                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="col-lg-12 text-center justify-content-center">&copy;<span id="year"></span> Anthony Palfrey</p>
+        <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </section>
+</body>
+</html>
