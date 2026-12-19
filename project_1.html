@@ -6,272 +6,106 @@
     <meta name="description" content="Don't Get Kitchen Nightmared, a first-person kitchen game built by a team of five in Unreal Engine 5.">
     <meta name="author" content="Anthony Palfrey">
     <title>Don't Get Kitchen Nightmared | Anthony Palfrey</title>
-    <!-- Google fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
-          rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="./src/styles-project.css">
 </head>
-
 <body>
     <a class="skip-link" href="#main-section">Skip to content</a>
-
-    <section id="header-section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.68)), url(assets/groupproject-image.webp);">
+    <header id="header-section" style="background-image: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.68)), url(assets/groupproject-image.webp);">
         <nav class="navbar navbar-expand-lg navbar-dark">
             <div class="container-fluid container-nav">
-                <a class="navbar-brand navbar-name fw-bold" href="index.html">
-                    Anthony Palfrey
-                    <p class="navbar-name-sub">Games programming student</p>
-                </a>
-                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="navbar-collapse collapse" id="navbarCollapse">
-                    <ul class="navbar-nav me-auto mb-2 mb-md-0 nav-margin-left">
+                <a class="navbar-brand navbar-name fw-bold" href="index.html">Anthony Palfrey<span class="navbar-name-sub">Games programming student</span></a>
+                <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="navbarCollapse">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 nav-margin-left">
                         <li class="nav-item"><a class="nav-link active text-nowrap" aria-current="page" href="index.html">HOME</a></li>
                         <li class="nav-item"><a class="nav-link active text-nowrap" href="index.html#about-section">ABOUT ME</a></li>
-                        <li class="nav-item"><a class="nav-link active text-nowrap" href="assets/pdf/CV_2026.pdf" target="_blank">RESUME</a></li>
+                        <li class="nav-item"><a class="nav-link active text-nowrap" href="assets/pdf/CV_2026.pdf" target="_blank" rel="noopener">RESUME</a></li>
                     </ul>
-                    <ul class="navbar-nav mb-2 mb-md-0 nav-margin-left social-list">
-                        <li class="nav-item ms-auto">
-                            <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
-                                <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
-                            </a>
-                        </li>
-                        <li class="nav-item ms-auto">
-                            <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
-                                <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
-                            </a>
-                        </li>
-                        <li class="nav-item ms-auto">
-                            <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
-                                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
-                                </svg>
-                            </a>
-                        </li>
-                        <li class="nav-item ms-auto">
-                            <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
-                                <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
-                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
-                                </svg>
-                            </a>
-                        </li>
-                    </ul>
+                    <ul class="navbar-nav mb-2 mb-lg-0 nav-margin-left social-list" data-social-links></ul>
                 </div>
             </div>
         </nav>
         <div id="project-intro" class="container">
-            <p class="back-row">
-                <a class="back-link" href="index.html" aria-label="Back to home page">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>
-                    Back to home
-                </a>
-            </p>
-
+            <p class="back-row"><a class="back-link" href="index.html" aria-label="Back to home page"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Back to home</a></p>
             <div class="row align-items-center g-4 g-xl-5">
                 <div class="col-lg-5">
                     <h1>Don't Get Kitchen Nightmared</h1>
-                    <p class="lead-sub project-lead">
-                        You're the lone chef in a chaotic kitchen. Complete fast-paced minigames, manage hazards and survive the countdown before your final food hygiene inspection.
-                    </p>
-                    <p class="project-status">Game | University (1st year)</p>
-                    <!-- <div class="project-actions">
-                        <a href="#" class="btn btn-outline-light" target="_blank">
-                            <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
-                            View on GitHub
-                        </a>
-                    </div> -->
+                    <p class="project-lead">You're the lone chef in a chaotic kitchen. Complete fast-paced minigames, manage hazards and survive the countdown before your final food hygiene inspection.</p>
+                    <p class="project-status">Game | University [Year 1]</p>
                 </div>
                 <div class="col-lg-7">
                     <video controls preload="metadata" class="video-wrapper" poster="assets/groupproject-image.webp">
-                        <source src="assets/video/kitchennightmares-video.mp4" type="video/mp4" />
+                        <source src="assets/video/kitchennightmares-video.mp4" type="video/mp4">
                         Your browser doesn't support embedded video.
                     </video>
                 </div>
             </div>
-
             <ul class="project-facts" aria-label="Project facts">
-                <li class="fact">
-
-                    <span class="fact-label">Role</span>
-                    <span class="fact-value">Gameplay & Systems Programmer</span>
-                </li>
-                <li class="fact">
-
-                    <span class="fact-label">Team</span>
-                    <span class="fact-value">5 people</span>
-                </li>
-                <li class="fact">
-
-                    <span class="fact-label">Duration</span>
-                    <span class="fact-value">12 weeks</span>
-                </li>
-                <li class="fact">
-
-                    <span class="fact-label">Software</span>
-                    <span class="fact-value">Unreal Engine 5</span>
-                </li>
-                <li class="fact">
-
-                    <span class="fact-label">Language</span>
-                    <span class="fact-value">Blueprints</span>
-                </li>
+                <li class="fact"><span class="fact-label">Role</span><span class="fact-value">Gameplay &amp; Systems Programmer</span></li>
+                <li class="fact"><span class="fact-label">Team</span><span class="fact-value">5 people</span></li>
+                <li class="fact"><span class="fact-label">Duration</span><span class="fact-value">12 weeks</span></li>
+                <li class="fact"><span class="fact-label">Software</span><span class="fact-value">Unreal Engine 5</span></li>
+                <li class="fact"><span class="fact-label">Language</span><span class="fact-value">Blueprints</span></li>
             </ul>
         </div>
-    </section>
+    </header>
 
-    <section id="main-section">
-        <div id="details">
+    <main id="main-section">
+        <section id="details">
             <div class="container">
                 <h2 class="details-header">Project Details</h2>
                 <div class="details-copy">
-                    <p class="lead-sub">
-                        Don't Get Kitchen Nightmared is a frantic first-person kitchen game developed by a <strong>five-person multidisciplinary team</strong> in <strong>Unreal Engine 5</strong>.
-                        Players have one minute to manage hazards and keep the kitchen under control before receiving a final food hygiene score.
-                    </p>
-                    <p class="lead-sub">
-                        I primarily focused on <strong>procedural generation</strong>, <strong>adaptive difficulty</strong> and <strong>AI behaviour</strong>. A major focus of my work was creating <strong>configurable systems</strong> that could be adjusted by designers without modifying their underlying logic.
-                    </p>
-                    <p class="lead-sub">
-                        The game took inspiration from the chaotic task management of Overcooked and the first-person interaction of Cooking Simulator. We used procedural and dynamic gameplay systems to create variation between short repeatable rounds.
-                    </p>
+                    <p>Don't Get Kitchen Nightmared is a frantic first-person kitchen game developed by a <strong>five-person multidisciplinary team</strong> in <strong>Unreal Engine 5</strong>. Players have one minute to manage hazards and keep the kitchen under control before receiving a final food hygiene score.</p>
+                    <p>I primarily focused on <strong>procedural generation</strong>, <strong>adaptive difficulty</strong> and <strong>AI behaviour</strong>. A major focus of my work was creating <strong>configurable systems</strong> that could be adjusted by designers without modifying their underlying logic.</p>
+                    <p>The game took inspiration from the chaotic task management of Overcooked and the first-person interaction of Cooking Simulator. We used procedural and dynamic gameplay systems to create variation between short repeatable rounds.</p>
                 </div>
             </div>
-        </div>
-
-        <main>
-            <article id="article-1">
-                <div class="container">
-                    <h2 class="details-header">My Contributions</h2>
-
-                    <div class="detail-row">
-                        <div class="detail-text">
-                            <h3>Procedural Generation</h3>
-                            <p>
-                                Handcrafted layouts alone made repeat runs predictable, so I built a <strong>seeded generator</strong> that builds up kitchens from a table of designer-set obstacles and hazards.
-                            </p>
-                            <p>
-                                A configurable grid governs placement, using <strong>weighted selection</strong> so designers can control what spawns, where it can appear, and how often, keeping tuning in data rather than hard-coded layouts.
-                            </p>
-                        </div>
-                        <div class="detail-media">
-                            <img src="assets/dgkn-procedural-data.png" alt="Procedural generation data" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-
-                    <div class="detail-row reverse">
-                        <div class="detail-text">
-                            <h3>Designer Workflow</h3>
-                            <p>
-                                I made the generator to reduce the amount of set-up that was repetitive when making a new Kitchen Layout.
-                            </p>
-                            <p>
-                                Actors spawned could <strong>snap to the nearest grid cell</strong> (size and dimensions were changeable). There was auto-position, rotation and scale.
-                            </p>
-                            <p>
-                                A few things needed more info, such as walls could <strong>orientate themselves</strong> towards other generated objects. Hazards (like fire) could find the correct Kitchen Utility to <strong>attach itself to</strong> so the gameplay piece did not need to be manually wired up.
-                            </p>
-                        </div>
-                        <div class="detail-media">
-                            <img src="assets/gif/dgkn-design-considerations.gif" alt="Design considerations in the editor" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-
-                    <div class="detail-row">
-                        <div class="detail-text">
-                            <h3>Adaptive Difficulty</h3>
-                            <p>
-                                A system where the <strong>difficulty curve</strong> is not static but is updated during the course of a run.
-                            </p>
-                            <p>
-                                This takes into account the player's performance and the amount of time left and gives a value which the game uses to adjust the difficulty throughout the round.
-                            </p>
-                        </div>
-                        <div class="detail-media">
-                            <img src="assets/dgkn-difficulty-calc.png" alt="Difficulty calculation" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-
-                    <div class="detail-row reverse">
-                        <div class="detail-text">
-                            <h3>Kitchen AI</h3>
-                            <p>
-                                I made some <strong>lightweight nav-behaviour</strong> for kitchen chefs and rats.
-                            </p>
-                            <p>
-                                The rat picks <strong>random reachable points</strong> to give it an erratic movement. The chef moves between the different obstacles in the kitchen stopping at each one before moving onto the next. This keeps both lightweight so that they add interest but do not steal focus from the main loop.
-                            </p>
-                        </div>
-                        <div class="detail-media">
-                            <img src="assets/gif/dgkn-ai.gif" alt="Chef and rat AI behaviour" loading="lazy" decoding="async">
-                        </div>
-                    </div>
-
-                    <div class="row justify-content-center reflection-row">
-                        <div class="reflection-text col-lg-10">
-                            <h2 class="reflection-title">Reflection</h2>
-                            <p>
-                                The scope changed over the 12 weeks as we nailed down the core loop of what we could actually finish.
-                            </p>
-                            <p>
-                                We removed or toned down things like deeper chef behaviours, persistent physics etc in favour of pre-defined sections of rooms and rules for placing objects which meant quicker iterations and less edge-cases.
-                            </p>
-                            <p>
-                                We also found through play-testing that the game was too hard at first, so we introduced a time-bonus for good plays to give more feedback to the player and make their actions have more of an impact.
-                            </p>
-                            <p>
-                                Being in a multi-discipline environment really highlighted how much of making good systems relies on practical trade-offs, balancing technical ideas against reliability, designer usability, and schedule.
-                            </p>
-                        </div>
+        </section>
+        <article id="article-1">
+            <div class="container">
+                <h2 class="details-header">My Contributions</h2>
+                <div class="detail-row">
+                    <div class="detail-text"><h3>Procedural Generation</h3><p>Handcrafted layouts alone made repeat runs predictable, so I built a <strong>seeded generator</strong> that builds up kitchens from a table of designer-set obstacles and hazards.</p><p>A configurable grid governs placement, using <strong>weighted selection</strong> so designers can control what spawns, where it can appear, and how often, keeping tuning in data rather than hard-coded layouts.</p></div>
+                    <div class="detail-media"><img src="assets/dgkn-procedural-data.png" alt="Procedural generation data" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="detail-row reverse">
+                    <div class="detail-text"><h3>Designer Workflow</h3><p>I made the generator to reduce the amount of set-up that was repetitive when making a new Kitchen Layout.</p><p>Actors spawned could <strong>snap to the nearest grid cell</strong> (size and dimensions were changeable). There was auto-position, rotation and scale.</p><p>A few things needed more info, such as walls could <strong>orientate themselves</strong> towards other generated objects. Hazards (like fire) could find the correct Kitchen Utility to <strong>attach itself to</strong> so the gameplay piece did not need to be manually wired up.</p></div>
+                    <div class="detail-media"><img src="assets/gif/dgkn-design-considerations.gif" alt="Design considerations in the editor" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="detail-row">
+                    <div class="detail-text"><h3>Adaptive Difficulty</h3><p>A system where the <strong>difficulty curve</strong> is not static but is updated during the course of a run.</p><p>This takes into account the player's performance and the amount of time left and gives a value which the game uses to adjust the difficulty throughout the round.</p></div>
+                    <div class="detail-media"><img src="assets/dgkn-difficulty-calc.png" alt="Difficulty calculation" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="detail-row reverse">
+                    <div class="detail-text"><h3>Kitchen AI</h3><p>I made some <strong>lightweight nav-behaviour</strong> for kitchen chefs and rats.</p><p>The rat picks <strong>random reachable points</strong> to give it an erratic movement. The chef moves between the different obstacles in the kitchen stopping at each one before moving onto the next. This keeps both lightweight so that they add interest but do not steal focus from the main loop.</p></div>
+                    <div class="detail-media"><img src="assets/gif/dgkn-ai.gif" alt="Chef and rat AI behaviour" loading="lazy" decoding="async"></div>
+                </div>
+                <div class="row justify-content-center reflection-row">
+                    <div class="reflection-text col-lg-10">
+                        <h2 class="reflection-title">Reflection</h2>
+                        <p>The scope changed over the 12 weeks as we nailed down the core loop of what we could actually finish.</p>
+                        <p>We removed or toned down things like deeper chef behaviours, persistent physics etc in favour of pre-defined sections of rooms and rules for placing objects which meant quicker iterations and less edge-cases.</p>
+                        <p>We also found through play-testing that the game was too hard at first, so we introduced a time-bonus for good plays to give more feedback to the player and make their actions have more of an impact.</p>
+                        <p>Being in a multi-discipline environment really highlighted how much of making good systems relies on practical trade-offs, balancing technical ideas against reliability, designer usability, and schedule.</p>
                     </div>
                 </div>
-            </article>
-        </main>
-        <p class="text-center justify-content-center"><a class="page-top-link active" href="#header-section" aria-label="Back to the page top">Back to the top</a></p>
-    </section>
+            </div>
+        </article>
+        <p class="text-center"><a class="page-top-link" href="#header-section">Back to the top</a></p>
+    </main>
 
-    <section id="footer-section">
-        <div class="row">
-            <div class="col-lg-3 text-center text-lg-start">
-                <p><span class="fw-bold">Anthony Palfrey</span><br />Games programming student</p>
-            </div>
-            <div class="col-lg-9 d-flex justify-content-center justify-content-lg-end">
-                <ul class="navbar-nav flex-row gap-3">
-                    <li class="nav-item ms-auto">
-                        <a class="nav-link active" href="https://github.com/anthonyrcp" aria-label="GitHub" target="_blank">
-                            <img src="assets/GitHub_Invertocat_White.webp" alt="" width="25" height="25" />
-                        </a>
-                    </li>
-                    <li class="nav-item ms-auto">
-                        <a class="nav-link active" href="https://anthonycode.itch.io/" aria-label="Itch.io" target="_blank">
-                            <img src="assets/itchio-logo-textless-white.webp" alt="" width="25" height="25" />
-                        </a>
-                    </li>
-                    <li class="nav-item ms-auto">
-                        <a class="nav-link active" href="https://www.linkedin.com/in/anthony-palfrey-6a623043b/" aria-label="LinkedIn" target="_blank">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-linkedin" viewBox="0 0 16 16" aria-hidden="true">
-                                <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
-                            </svg>
-                        </a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link active" href="mailto:anthonyrcp.dev@gmail.com" aria-label="Email">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="25" height="25" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16" aria-hidden="true">
-                                <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
-                            </svg>
-                        </a>
-                    </li>
-                </ul>
-            </div>
+    <footer id="footer-section">
+        <div class="row align-items-center">
+            <div class="col-lg-3 text-center text-lg-start"><p class="mb-2 mb-lg-0"><span class="fw-bold">Anthony Palfrey</span><br>Games programming student</p></div>
+            <div class="col-lg-9 d-flex justify-content-center justify-content-lg-end"><ul class="navbar-nav flex-row gap-3 social-list" data-social-links></ul></div>
         </div>
-
-        <p class="col-lg-12 text-center justify-content-center">&copy;<span id="year"></span> Anthony Palfrey</p>
-        <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    </section>
+        <p class="text-center mt-3 mb-0">&copy;<span id="year"></span> Anthony Palfrey</p>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="scripts/project-shell.js"></script>
 </body>
 </html>
